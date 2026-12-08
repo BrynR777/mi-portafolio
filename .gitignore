@@ -1,12 +1,18 @@
 # Variables de entorno y secretos
 .env
 
-# Dependencias (se regeneran con npm install)
+# Dependencias
 node_modules/
 
 # Archivos de registro
 *.log
 
-# Archivo del sistema operativo
+# Archivos del sistema operativo
 .DS_Store
 Thumbs.db
+
+# Configuraciones locales
+config.local.json
+
+# Copias de respaldo
+respaldos/
