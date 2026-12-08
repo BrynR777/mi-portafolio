@@ -53,8 +53,10 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 **Criterios de aceptación:**
 
-<!-- TODO: escribe mínimo 3 criterios con el formato Dado / cuando / entonces -->
-- [ ] TODO
+
+- [ ] Dado que ingreso al portafolio, cuando llego al final de la página, entonces veo el nombre del aprendiz y el año 2026.
+- [ ] Dado que estoy en el pie de página, cuando reviso su contenido, entonces encuentro enlaces a las redes sociales del aprendiz.
+- [ ] Dado que hago clic en una red social, cuando se abre el enlace, entonces aparece en una nueva pestaña.
 
 **Issue:** #
 
@@ -68,10 +70,9 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 **Criterios de aceptación:**
 
-<!-- TODO: escribe mínimo 3 criterios con el formato Dado / cuando / entonces.
-     Pista: ¿el enlace abre en una pestaña nueva? ¿Qué texto muestra? -->
-- [ ] TODO
-
+- [ ] Dado que ingreso a la sección de proyectos, cuando observo las tarjetas, entonces cada proyecto tiene un enlace llamado "Ver código".
+- [ ] Dado que hago clic en "Ver código", cuando se abre GitHub, entonces veo el repositorio correspondiente al proyecto.
+- [ ] Dado que selecciono el enlace de un proyecto, cuando se abre el repositorio, entonces aparece en una nueva pestaña.
 **Issue:** #
 
 ---
@@ -84,9 +85,9 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 **Criterios de aceptación:**
 
-<!-- TODO: escribe mínimo 3 criterios con el formato Dado / cuando / entonces.
-     Pista: ¿qué pasa con las 3 tarjetas en una pantalla de menos de 600 px? -->
-- [ ] TODO
+- [ ] Dado que ingreso desde una pantalla de 600 píxeles o menos, cuando observo los proyectos, entonces las tarjetas aparecen en una sola columna.
+- [ ] Dado que ingreso desde un celular, cuando recorro el portafolio, entonces no necesito desplazarme horizontalmente.
+- [ ] Dado que utilizo el menú desde un celular, cuando selecciono sus enlaces, entonces puedo navegar sin necesidad de hacer zoom.
 
 **Issue:** #
 
