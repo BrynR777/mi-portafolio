@@ -105,15 +105,15 @@ manera más rápida y cómoda.
 
 **Criterios de aceptación:**
 
-- [ ] Dado que ingreso al portafolio, cuando visualizo
+- [X] Dado que ingreso al portafolio, cuando visualizo
       la página, entonces encuentro un botón para
       volver al inicio.
 
-- [ ] Dado que estoy en la parte inferior de la página,
+- [X] Dado que estoy en la parte inferior de la página,
       cuando presiono el botón, entonces regreso
       suavemente al inicio.
 
-- [ ] Dado que ingreso desde un celular, cuando
+- [X] Dado que ingreso desde un celular, cuando
       visualizo el botón, entonces puedo utilizarlo
       sin que interfiera con el contenido.
 
