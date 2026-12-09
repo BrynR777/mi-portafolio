@@ -84,3 +84,19 @@ section {
 .redes a:hover {
     text-decoration: underline;
 }
+
+.ver-codigo {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background: #40c463;
+    color: #10151b;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.ver-codigo:hover {
+    background: #2ea043;
+    color: white;
+}
