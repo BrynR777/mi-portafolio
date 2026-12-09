@@ -93,27 +93,14 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 ---
 
-
 ## HU-06 · Botón para volver al inicio
 
-**Historia:**
+**Como** visitante del portafolio, **quiero** tener un botón para volver al inicio de la página, **para** navegar de manera rápida y cómoda.
 
-Como visitante del portafolio, quiero tener un botón
-para volver al inicio de la página, para navegar de
-manera más rápida y cómoda.
+### Criterios de aceptación
 
-**Criterios de aceptación:**
-
-- [X] Dado que ingreso al portafolio, cuando visualizo
-      la página, entonces encuentro un botón para
-      volver al inicio.
-
-- [X] Dado que estoy en la parte inferior de la página,
-      cuando presiono el botón, entonces regreso
-      suavemente al inicio.
-
-- [X] Dado que ingreso desde un celular, cuando
-      visualizo el botón, entonces puedo utilizarlo
-      sin que interfiera con el contenido.
+- [ ] Dado que ingreso al portafolio, cuando visualizo la página, entonces encuentro un botón para volver al inicio.
+- [ ] Dado que estoy al final de la página, cuando presiono el botón, entonces regreso suavemente al inicio.
+- [ ] Dado que ingreso desde un celular, cuando utilizo el botón, entonces funciona correctamente sin interferir con el contenido.
 
 **Issue:** #6
