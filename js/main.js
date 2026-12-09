@@ -1,2 +1,6 @@
 // Muestra el año actual en el pie de página
-document.getElementById('anio').textContent = new Date().getFullYear();
+const anio = document.getElementById('anio');
+
+if (anio) {
+    anio.textContent = new Date().getFullYear();
+}
