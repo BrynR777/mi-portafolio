@@ -93,7 +93,6 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 ---
 
-## HU-06 · (RETO) Escribe tu propia historia
 
 ## HU-06 · Botón para volver al inicio
 
